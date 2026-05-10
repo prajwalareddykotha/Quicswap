@@ -1,0 +1,100 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+  }
+  
+  header {
+    text-align: center;
+    padding: 20px;
+    background-color: #751f62;
+    color: white;
+  }
+  
+  .title {
+    font-size: 3rem;
+    margin: 10px 0;
+  }
+  
+  marquee {
+    color: #fff;
+    font-size: 1.2rem;
+    background-color: #751f62;
+    padding: 10px 0;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #751f62;
+    padding: 10px 20px;
+  }
+  
+  .logo {
+    font-size: 1.8rem;
+    color: white;
+    font-weight: bold;
+  }
+  
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+  
+  nav ul li {
+    margin-left: 20px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+  }
+  
+  nav a:hover {
+    color: #751f62;
+  }
+  
+  .welcome {
+    text-align: center;
+    margin: 50px auto;
+    max-width: 600px;
+  }
+  
+  h2 {
+    font-size: 2.5rem;
+    color: #751f62;
+  }
+  
+  p {
+    font-size: 1.2rem;
+    color: rgb(26, 21, 21);
+  }
+  
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #751f62;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #0057b300;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #751f62;
+    color: white;
+  }
+  

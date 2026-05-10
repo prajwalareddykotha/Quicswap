@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wishlist - QuicSwap</title>
+  <link rel="stylesheet" href="wishlist.css" />
+  <script defer src="wishlist.js"></script>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">QuicSwap</div>
+    <ul>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+      <li><a href="buyer.html">Buy</a></li>
+      <li><a href="wishlist.html" class="active">Wishlist</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1>Your Wishlist</h1>
+
+    <!-- Search Wishlist -->
+    <input type="text" id="search" placeholder="Search wishlist..." />
+
+    <!-- Wishlist Items -->
+    <div class="wishlist" id="wishlist">
+      <div class="item">
+        <img src="book.jpg" alt="Book Image" class="item-img" />
+        <div class="item-details">
+          <h3>Introduction to Algorithms</h3>
+          <p>Condition: Good</p>
+          <p>Price: ₹570</p>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="instrument.jpg" alt="Instrument Image" class="item-img" />
+        <div class="item-details">
+          <h3>Casio Keyboard</h3>
+          <p>Condition: Like New</p>
+          <p>Price: ₹1100</p>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="mouse.jpg" alt="Gaming Mouse Image" class="item-img" />
+        <div class="item-details">
+          <h3>Logitech G502 Gaming Mouse</h3>
+          <p>Condition: Excellent</p>
+          <p>Price: ₹3,500</p>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="lamp.jpg" alt="Desk Lamp Image" class="item-img" />
+        <div class="item-details">
+          <h3>Philips LED Desk Lamp</h3>
+          <p>Condition: Like New</p>
+          <p>Price: ₹1,200</p>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="headphones.jpg" alt="Headphones Image" class="item-img" />
+        <div class="item-details">
+          <h3>Sony WH-1000XM4 Noise Cancelling Headphones</h3>
+          <p>Condition: Almost New</p>
+          <p>Price: ₹19,000</p>
+          <button class="remove-btn">Remove</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add Item Section -->
+    <div class="add-item">
+      <h2>Add to Wishlist</h2>
+      <input type="text" id="item-name" placeholder="Item Name" />
+      <input type="text" id="item-condition" placeholder="Condition (e.g., New, Good)" />
+      <input type="number" id="item-price" placeholder="Price (₹)" />
+      <button id="add-btn">Add Item</button>
+    </div>
+  </div>
+</body>
+</html>

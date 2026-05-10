@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="chat.css" />
+  <title>Buyer-Seller Chat</title>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">Buyer-Seller Chat</div>
+    <div class="chat-box" id="chatBox">
+      <div class="message buyer">Hello! Is this item still available?</div>
+      <div class="message seller">Yes, it is! Would you like to know more details?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="messageInput" placeholder="Type your message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <!-- Virtual Keyboard -->
+    <div class="virtual-keyboard" id="keyboard">
+      <button onclick="addToInput('Q')">Q</button>
+      <button onclick="addToInput('W')">W</button>
+      <button onclick="addToInput('E')">E</button>
+      <button onclick="addToInput('R')">R</button>
+      <button onclick="addToInput('T')">T</button>
+      <button onclick="addToInput('Y')">Y</button>
+      <button onclick="addToInput('U')">U</button>
+      <button onclick="addToInput('I')">I</button>
+      <button onclick="addToInput('O')">O</button>
+      <button onclick="addToInput('P')">P</button>
+      
+      <button onclick="addToInput('A')">A</button>
+      <button onclick="addToInput('S')">S</button>
+      <button onclick="addToInput('D')">D</button>
+      <button onclick="addToInput('F')">F</button>
+      <button onclick="addToInput('G')">G</button>
+      <button onclick="addToInput('H')">H</button>
+      <button onclick="addToInput('J')">J</button>
+      <button onclick="addToInput('K')">K</button>
+      <button onclick="addToInput('L')">L</button>
+      <button onclick="addToInput(' ')" style="grid-column: span 2;">Space</button>
+      
+      <button onclick="deleteLastChar()" style="grid-column: span 2; background-color: #79085b; color: white;">Delete</button>
+    </div>
+  </div>
+
+  <script>
+    function addToInput(char) {
+      const input = document.getElementById('messageInput');
+      input.value += char;
+    }
+
+    function deleteLastChar() {
+      const input = document.getElementById('messageInput');
+      input.value = input.value.slice(0, -1);
+    }
+
+    function sendMessage() {
+      const input = document.getElementById('messageInput');
+      const chatBox = document.getElementById('chatBox');
+      if (input.value.trim() !== '') {
+        const message = document.createElement('div');
+        message.classList.add('message', 'buyer');
+        message.textContent = input.value;
+        chatBox.appendChild(message);
+        input.value = '';
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }
+    }
+  </script>
+</body>
+</html>

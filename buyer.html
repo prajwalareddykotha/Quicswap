@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Items - QuicSwap</title>
+    <link rel="stylesheet" href="buyer.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">QuicSwap</div>
+        <ul>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="buyer.html">Buy</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+        </ul>
+      </nav>
+
+    <div class="container">
+        <h1>Available Items</h1>
+
+        <!-- Item 1 -->
+        <div class="item">
+            <img src="book.jpg" alt="Introduction to Algorithms" class="item-img">
+            <div class="item-details">
+                <h3>Introduction to Algorithms</h3>
+                <p>Condition: Good</p>
+                <p>Price: ₹570</p>
+                <p>Rating: ⭐⭐⭐⭐☆ (4.2/5)</p>
+                <button class="chat-btn" onclick="openChat('Seller A')">Chat with Seller</button>
+            </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="item">
+            <img src="instrument.jpg" alt="Casio Keyboard" class="item-img">
+            <div class="item-details">
+                <h3>Casio Keyboard</h3>
+                <p>Condition: Like New</p>
+                <p>Price: ₹1100</p>
+                <p>Rating: ⭐⭐⭐⭐⭐ (4.8/5)</p>
+                <button class="chat-btn" onclick="openChat('Seller B')">Chat with Seller</button>
+            </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="item">
+            <img src="lamp.jpg" alt="Lamp" class="item-img">
+            <div class="item-details">
+                <h3>Sony Lamp</h3>
+                <p>Condition: Excellent</p>
+                <p>Price: ₹20,000</p>
+                <p>Rating: ⭐⭐⭐⭐☆ (4.5/5)</p>
+                <button class="chat-btn" onclick="openChat('Seller C')">Chat with Seller</button>
+            </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="item">
+            <img src="mouse.jpg" alt="Gaming Mouse Image" class="item-img">
+            <div class="item-details">
+                <h3>Gaming Mouse </h3>
+                <p>Condition: Old</p>
+                <p>Price: ₹3000</p>
+                <p>Rating: ⭐⭐⭐☆☆ (3.7/5)</p>
+                <button class="chat-btn" onclick="openChat('Seller D')">Chat with Seller</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openChat(seller) {
+            window.location.href = `chat.html?seller=${encodeURIComponent(seller)}`;
+        }
+    </script>
+
+</body>
+</html>

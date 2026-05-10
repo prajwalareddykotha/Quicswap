@@ -1,0 +1,135 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  color: #333333;
+}
+
+/* Navigation Bar */
+nav {
+  background: #79085b;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: #4b0239;
+}
+
+/* Container */
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Wishlist Items */
+.wishlist .item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f7cdd6;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.wishlist .item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(121, 8, 91, 0.3);
+}
+
+.item-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.item-details {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.remove-btn {
+  background: #79085b;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.remove-btn:hover {
+  background: #4b0239;
+  transform: scale(1.05);
+}
+
+/* Add Item Section */
+.add-item {
+  margin-top: 20px;
+  padding: 15px;
+  background: #e6a6c7;
+  border-radius: 10px;
+}
+
+input, button {
+  width: 90%;
+  margin: 5px;
+  padding: 8px;
+  border: 1px solid #bfbfbf;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button {
+  background: #79085b;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #4b0239;
+  transform: scale(1.05);
+}
